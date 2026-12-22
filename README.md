@@ -1,7 +1,5 @@
 i'm **_rama_**, a novice programmer
-with nothing fancy to show :')
-
-(...YET)
+with nothing fancy to show yet :')
 
 right now, im just focused on building small little skills while working on BIG projects in the background,
 hint hint ;)
